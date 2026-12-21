@@ -10,7 +10,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    font-family: Arial, sans-serif;
+    font-family: Georgia, 'Times New Roman', serif;
     margin: 0;
     padding: 16px;
 }
@@ -28,6 +28,7 @@ h1 {
     font-size: 26px;
     padding: 6px 0;
     margin: 0 0 20px 0;
+    font-weight: bold;
 }
 .kho-xanh {
     font-style: italic;
