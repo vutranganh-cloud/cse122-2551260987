@@ -2,15 +2,21 @@
     --mau-xanh: #0033CC;
     --mau-do: #D40000;
 }
+* {
+    box-sizing: border-box;
+}
 body {
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
     font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 16px;
 }
 .khung-tho {
-    width: 640px;
+    width: 100%;
+    max-width: 640px;
     background-color: #FFFDE7;
     border: 1px solid #9E9E9E;
     padding: 24px;
@@ -37,4 +43,12 @@ hr {
     width: 55%;
     border: none;
     border-top: 1px solid var(--mau-xanh);
+}
+@media (max-width: 700px) {
+    .khung-tho {
+        padding: 16px;
+    }
+    h1 {
+        font-size: 22px;
+    }
 }
