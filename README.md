@@ -10,6 +10,22 @@ Phát triển ứng dụng web cơ bản.
 Xây dựng trang web trình bày bài thơ Bốn mùa
 bằng HTML5 và CSS3 theo yêu cầu của đề bài.
 
+### Bài 02 - Hành trình Trung Hoa
+
+Xây dựng trang web quảng cáo tour du lịch Trung Hoa
+bằng HTML5 và CSS3.
+
+Các kỹ thuật sử dụng:
+- CSS Linear Gradient
+- Text Shadow
+- Float
+- Text Align
+- CSS Variables
+- Responsive Design
+- Media Queries
+
+Đường dẫn: [Xem mã nguồn bài 02](ex02/index.html)
+
 ## Technologies
 
 - HTML5
@@ -27,8 +43,11 @@ ngoài trình duyệt web.
 ## Usage
 
 1. Mở repository bằng Visual Studio Code.
-2. Truy cập thư mục ex01.
-3. Mở tệp index.html bằng trình duyệt hoặc Live Server.
+2. Chọn thư mục bài tập cần xem:
+   - ex01: Trang thơ Bốn mùa.
+   - ex02: Quảng cáo tour Hành trình Trung Hoa.
+3. Mở tệp index.html bằng trình duyệt
+   hoặc Live Server.
 
 ## Author
 
