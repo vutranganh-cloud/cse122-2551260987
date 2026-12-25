@@ -1,36 +1,57 @@
+:root {
+    --primary: #1668C1;
+    --page-bg: #EAF0F6;
+    --nav-bg: #F7FAFD;
+    --nav-border: #DCE6F2;
+    --card-bg: #FFFFFF;
+    --divider: #EEEEEE;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 html {
     scroll-behavior: smooth;
 }
+
 body {
     font-family: Arial, sans-serif;
     font-size: 14px;
-    background-color: #EAF0F6;
+    background-color: var(--page-bg);
     margin: 0;
+    padding: 0 12px;
 }
+
 .container {
     max-width: 1040px;
     margin: 24px auto;
-    background-color: #FFFFFF;
+    background-color: var(--card-bg);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
+
 header {
     padding: 16px 20px;
-    border-radius: 3px solid #1668C1;
+    border-bottom: 3px solid var(--primary);
 }
+
 h1 {
-    color: #1668C1;
+    color: var(--primary);
     font-size: 26px;
     margin: 0;
 }
-.bo-cuc {
+
+.layout {
     display: grid;
     grid-template-columns: 210px 1fr;
 }
+
 nav {
-    background-color: #F4F7FA;
+    background-color: var(--nav-bg);
     padding: 16px;
-    border-right: 1px solid #E0E5EB;
+    border-right: 1px solid var(--nav-border);
 }
+
 nav h2 {
     font-size: 12px;
     color: #777777;
@@ -38,59 +59,116 @@ nav h2 {
     letter-spacing: 1px;
     margin: 0 0 10px;
 }
+
 nav a {
     display: block;
-    color: #1668C1;
+    color: var(--primary);
     text-decoration: none;
     padding: 5px 0;
 }
-nav a:hover {
+
+nav a:hover,
+nav a:focus-visible {
     text-decoration: underline;
+    outline-offset: 2px;
 }
+
 main {
     padding: 24px 20px;
 }
+
 section {
     margin-bottom: 24px;
 }
-.tieu-de-muc {
-    background-color: #1668C1;
-    color: #FFFFFF;
+
+.section-title {
+    background-color: var(--primary);
+    color: var(--card-bg);
     font-size: 16px;
     font-weight: normal;
-    padding: 8px 12px;
+    padding: 7px 12px;
     border-radius: 3px;
     margin: 0 0 12px;
 }
-.bai-viet {
+
+.post {
     display: grid;
     grid-template-columns: 1fr 140px;
     gap: 16px;
     padding: 12px 0;
-    border-bottom: 1px solid #EEEEEE;
+    border-bottom: 1px solid var(--divider);
+    align-items: start;
 }
-.bai-viet h3 {
-    color: #1668C1;
+
+.post-text-only {
+    grid-template-columns: 1fr;
+}
+
+.post h3 {
+    color: var(--primary);
     font-size: 15px;
     margin: 0 0 6px;
 }
-.bai-viet p {
+
+.post p {
     margin: 0;
     line-height: 1.6;
 }
-.bai-viet img {
+
+.post img {
     width: 140px;
+    max-width: 100%;
     height: auto;
     border-radius: 4px;
 }
-.ve-dau-trang {
+
+.back-to-top {
     display: block;
     text-align: right;
-    color: #1668C1;
+    color: var(--primary);
     font-size: 13px;
     text-decoration: none;
     margin-top: 10px;
 }
-.ve-dau-trang:hover {
+
+.back-to-top:hover,
+.back-to-top:focus-visible {
     text-decoration: underline;
+    outline-offset: 2px;
+}
+
+footer {
+    border-top: 1px solid var(--divider);
+    padding: 14px 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #555555;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .container {
+        margin: 12px auto;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        border-right: none;
+        border-bottom: 1px solid var(--nav-border);
+    }
+
+    .post {
+        grid-template-columns: 1fr;
+    }
+
+    .post img {
+        width: 100%;
+        max-width: 280px;
+    }
 }
