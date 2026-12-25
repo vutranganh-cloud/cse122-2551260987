@@ -144,6 +144,18 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 11](ex11/index.html)
 
+### Bài 12 - Ứng dụng In lịch tờ theo Ngày – Tháng – Năm
+
+Xây dựng ứng dụng mô phỏng tờ lịch bloc truyền thống kèm biểu mẫu tra cứu ngày/tháng/năm và lời chào tự động theo giờ thực tế.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<main>`, `<section>`, `<form>`, `aria-live="polite"`)
+- CSS Variables (`:root`), Flexbox & Responsive Design (`@media`)
+- JavaScript ES6+: `new Date()`, `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`
+- Xử lý sự kiện `submit`, chặn tải lại trang bằng `event.preventDefault()` và kiểm tra ngày hợp lệ
+
+Đường dẫn: [Xem mã nguồn bài 12](ex12/index.html)
+
 ## Folder Structure
 
 ```text
@@ -219,6 +231,14 @@ cse122-2551260987/
 │       ├── 4-fansipan.jpg
 │       ├── 5-mekong.jpg
 │       └── 6-phong-nha.jpg
+├── ex12/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── Nen.gif
 ├── .gitignore
 └── README.md
 ```
@@ -227,6 +247,7 @@ cse122-2551260987/
 
 - HTML5 & HTML5 Forms
 - CSS3
+- JavaScript (ES6+)
 - CSS Variables (`:root`)
 - Flexbox & CSS Grid
 - CSS Transforms & Transitions
@@ -252,6 +273,7 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex09`: Trang Hồ sơ cá nhân trực tuyến (CV Online).
    - `ex10`: Biểu mẫu liên hệ khách hàng (HTML5 Form).
    - `ex11`: Thư viện ảnh danh thắng Việt Nam.
+   - `ex12`: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm.
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
