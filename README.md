@@ -84,6 +84,18 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 06](ex06/index.html)
 
+### Bài 07 - Chương trình khuyến mãi dầu gội Double Rich
+
+Xây dựng trang giới thiệu chương trình khuyến mãi **Double Rich** với dải tiêu đề kép, bố cục 2 cột có đường phân cách dọc và ảnh sản phẩm nổi góc phải.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<main>`, `<article>`, `<header>`, `<section>`)
+- CSS Grid 2 cột với đường phân cách (`1fr 1px 1fr`)
+- Float ảnh sản phẩm kết hợp Responsive Design (`@media`)
+- CSS Variables (`:root`)
+
+Đường dẫn: [Xem mã nguồn bài 07](ex07/index.html)
+
 ## Folder Structure
 
 ```text
@@ -122,6 +134,12 @@ cse122-2551260987/
 │   │   └── style.css
 │   └── images/
 │       └── Bat.gif
+├── ex07/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── DoubleRich.jpg
 ├── .gitignore
 └── README.md
 ```
@@ -133,7 +151,7 @@ cse122-2551260987/
 - CSS Variables (`:root`)
 - Flexbox & CSS Grid
 - CSS Transforms & Transitions
-- Pseudo-elements (`::first-letter`)
+- Pseudo-elements (`::first-letter`, `::before`)
 - Responsive Web Design & Media Queries
 
 ## Installation
@@ -150,6 +168,7 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex04`: Trang giới thiệu thành phố Đà Nẵng.
    - `ex05`: Trang giới thiệu Công ty Hoa tươi Nhân Ái.
    - `ex06`: Bảng danh sách Các món ngon Hà Nội.
+   - `ex07`: Chương trình khuyến mãi dầu gội Double Rich.
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
