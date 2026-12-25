@@ -108,6 +108,18 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 08](ex08/index.html)
 
+### Bài 09 - Trang Hồ sơ cá nhân trực tuyến (CV Online)
+
+Xây dựng trang CV trực tuyến 2 cột gồm ảnh đại diện chữ viết tắt hình tròn (Initials Avatar) vẽ bằng CSS và danh sách kỹ năng dạng viên thuốc (chip).
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<main>`, `<article>`, `<aside>`, `<section>`, `<h1>`, `<h2>`)
+- CSS Grid 2 cột (`280px 1fr`) và Flexbox
+- CSS Linear Gradient, `border-radius: 50%` (avatar) và `border-radius: 999px` (chip)
+- CSS Variables (`:root`) và Responsive Design (`@media`)
+
+Đường dẫn: [Xem mã nguồn bài 09](ex09/index.html)
+
 ## Folder Structure
 
 ```text
@@ -164,6 +176,10 @@ cse122-2551260987/
 │       ├── Am_thuc.jpg
 │       ├── nhac_thieu_nhi.jpg
 │       └── Nhac_dan_ca.jpg
+├── ex09/
+│   ├── index.html
+│   └── css/
+│       └── style.css
 ├── .gitignore
 └── README.md
 ```
@@ -194,6 +210,7 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex06`: Bảng danh sách Các món ngon Hà Nội.
    - `ex07`: Chương trình khuyến mãi dầu gội Double Rich.
    - `ex08`: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?".
+   - `ex09`: Trang Hồ sơ cá nhân trực tuyến (CV Online).
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
