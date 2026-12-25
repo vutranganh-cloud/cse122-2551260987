@@ -1,19 +1,24 @@
 # CSE122 - Phát triển ứng dụng web cơ bản
 
-## Description
+Repository lưu trữ các bài tập thực hành học phần Phát triển ứng dụng web cơ bản.
 
-Repository lưu trữ các bài tập thực hành học phần
-Phát triển ứng dụng web cơ bản.
+## Description
 
 ### Bài 01 - Trang thơ Bốn mùa
 
-Xây dựng trang web trình bày bài thơ Bốn mùa
-bằng HTML5 và CSS3 theo yêu cầu của đề bài.
+Xây dựng trang web trình bày bài thơ **Bốn mùa** bằng HTML5 và CSS3 theo yêu cầu của đề bài.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<main>`, `<article>`, `<header>`, `<section>`)
+- CSS Variables (`:root`)
+- Flexbox căn giữa bố cục
+- Responsive Design & Media Queries
+
+Đường dẫn: [Xem mã nguồn bài 01](ex01/index.html)
 
 ### Bài 02 - Hành trình Trung Hoa
 
-Xây dựng trang web quảng cáo tour du lịch Trung Hoa
-bằng HTML5 và CSS3.
+Xây dựng trang web quảng cáo tour du lịch Trung Hoa bằng HTML5 và CSS3.
 
 Các kỹ thuật sử dụng:
 - CSS Linear Gradient
@@ -26,28 +31,65 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 02](ex02/index.html)
 
+### Bài 03 - Trang giới thiệu Di sản Vịnh Hạ Long
+
+Xây dựng trang web giới thiệu **Vịnh Hạ Long – Kỳ quan thiên nhiên thế giới** theo phong cách báo chí bằng HTML5 và CSS3.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<main>`, `<article>`, `<header>`) và `meta description`
+- CSS Variables (`:root`)
+- CSS Linear Gradient
+- Hộp dẫn nhập (Sapo) nổi bật
+- Pseudo-element `::first-letter` (Drop Cap)
+- Float ảnh bên phải & Responsive Design
+
+Đường dẫn: [Xem mã nguồn bài 03](ex03/index.html)
+
+## Folder Structure
+
+```text
+cse122-2551260987/
+├── ex01/
+│   ├── index.html
+│   └── css/
+│       └── style.css
+├── ex02/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── greatwall.jpg
+├── ex03/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── vinh-ha-long.jpg
+├── .gitignore
+└── README.md
+```
+
 ## Technologies
 
 - HTML5
 - CSS3
-- CSS Variables
+- CSS Variables (`:root`)
 - Flexbox
-- Responsive Web Design
-- Media Queries
+- Pseudo-elements (`::first-letter`)
+- Responsive Web Design & Media Queries
 
 ## Installation
 
-Không yêu cầu cài đặt thư viện hay phần mềm bổ sung
-ngoài trình duyệt web.
+Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trình duyệt web.
 
 ## Usage
 
 1. Mở repository bằng Visual Studio Code.
 2. Chọn thư mục bài tập cần xem:
-   - ex01: Trang thơ Bốn mùa.
-   - ex02: Quảng cáo tour Hành trình Trung Hoa.
-3. Mở tệp index.html bằng trình duyệt
-   hoặc Live Server.
+   - `ex01`: Trang thơ Bốn mùa.
+   - `ex02`: Quảng cáo tour Hành trình Trung Hoa.
+   - `ex03`: Trang giới thiệu Di sản Vịnh Hạ Long.
+3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
 
