@@ -45,6 +45,19 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 03](ex03/index.html)
 
+### Bài 04 - Trang giới thiệu thành phố Đà Nẵng
+
+Xây dựng trang web giới thiệu **Đà Nẵng – Thành phố đáng sống** với ảnh banner ngang, chữ cái đầu rơi màu đỏ và dải băng tiêu đề phụ căn phải.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<main>`, `<header>`, `<h1>`, `<h2>`, `<strong>`) và `meta description`
+- CSS Variables (`:root`)
+- `object-fit: cover` và hiệu ứng hover `transform: scale()`
+- Pseudo-element `::first-letter` (Drop Cap)
+- Responsive Design & Media Queries
+
+Đường dẫn: [Xem mã nguồn bài 04](ex04/index.html)
+
 ## Folder Structure
 
 ```text
@@ -65,6 +78,12 @@ cse122-2551260987/
 │   │   └── style.css
 │   └── images/
 │       └── vinh-ha-long.jpg
+├── ex04/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── da-nang.jpg
 ├── .gitignore
 └── README.md
 ```
@@ -75,6 +94,7 @@ cse122-2551260987/
 - CSS3
 - CSS Variables (`:root`)
 - Flexbox
+- CSS Transforms & Transitions
 - Pseudo-elements (`::first-letter`)
 - Responsive Web Design & Media Queries
 
@@ -89,6 +109,7 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex01`: Trang thơ Bốn mùa.
    - `ex02`: Quảng cáo tour Hành trình Trung Hoa.
    - `ex03`: Trang giới thiệu Di sản Vịnh Hạ Long.
+   - `ex04`: Trang giới thiệu thành phố Đà Nẵng.
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
