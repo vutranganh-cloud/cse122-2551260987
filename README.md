@@ -58,6 +58,19 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 04](ex04/index.html)
 
+### Bài 05 - Trang giới thiệu Công ty Hoa tươi Nhân Ái
+
+Xây dựng trang giới thiệu **Công ty Hoa tươi Nhân Ái** với bố cục 2 cột bằng CSS Grid và 2 kiểu danh sách không thứ tự (`square` và `circle`).
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<header>`, `<main>`, `<figure>`, `<section>`, `<footer>`)
+- CSS Grid 2 cột (`220px 1fr`)
+- CSS Variables (`:root`)
+- Danh sách `list-style-type: square` và `circle`
+- Responsive Design & Media Queries
+
+Đường dẫn: [Xem mã nguồn bài 05](ex05/index.html)
+
 ## Folder Structure
 
 ```text
@@ -84,6 +97,12 @@ cse122-2551260987/
 │   │   └── style.css
 │   └── images/
 │       └── da-nang.jpg
+├── ex05/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── Rose.gif
 ├── .gitignore
 └── README.md
 ```
@@ -93,7 +112,7 @@ cse122-2551260987/
 - HTML5
 - CSS3
 - CSS Variables (`:root`)
-- Flexbox
+- Flexbox & CSS Grid
 - CSS Transforms & Transitions
 - Pseudo-elements (`::first-letter`)
 - Responsive Web Design & Media Queries
@@ -110,6 +129,7 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex02`: Quảng cáo tour Hành trình Trung Hoa.
    - `ex03`: Trang giới thiệu Di sản Vịnh Hạ Long.
    - `ex04`: Trang giới thiệu thành phố Đà Nẵng.
+   - `ex05`: Trang giới thiệu Công ty Hoa tươi Nhân Ái.
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
