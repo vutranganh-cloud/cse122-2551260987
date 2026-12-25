@@ -96,6 +96,18 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 07](ex07/index.html)
 
+### Bài 08 - Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?"
+
+Xây dựng cổng thông tin nhiều chuyên mục với menu dọc 5 liên kết neo nội bộ, cuộn mượt và danh sách bài viết kèm ảnh thu nhỏ.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`)
+- Liên kết neo nội bộ (`#tinh-yeu`, `#suc-khoe`, `#du-lich`, `#am-thuc`, `#am-nhac`, `#top`) và `scroll-behavior: smooth`
+- CSS Grid 2 cột (`210px 1fr`) & lưới bài viết (`1fr 140px`)
+- CSS Variables (`:root`), `:focus-visible` và Responsive Design
+
+Đường dẫn: [Xem mã nguồn bài 08](ex08/index.html)
+
 ## Folder Structure
 
 ```text
@@ -140,6 +152,18 @@ cse122-2551260987/
 │   │   └── style.css
 │   └── images/
 │       └── DoubleRich.jpg
+├── ex08/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── traucau.jpg
+│       ├── comtrua.jpg
+│       ├── Suc_khoe_03.jpg
+│       ├── nosmoke.jpg
+│       ├── Am_thuc.jpg
+│       ├── nhac_thieu_nhi.jpg
+│       └── Nhac_dan_ca.jpg
 ├── .gitignore
 └── README.md
 ```
@@ -169,6 +193,7 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex05`: Trang giới thiệu Công ty Hoa tươi Nhân Ái.
    - `ex06`: Bảng danh sách Các món ngon Hà Nội.
    - `ex07`: Chương trình khuyến mãi dầu gội Double Rich.
+   - `ex08`: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?".
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
