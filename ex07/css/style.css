@@ -1,61 +1,104 @@
+:root {
+    --primary: #C8102E;
+    --pink-bg: #FBE3E8;
+    --page-bg: #ECEFF1;
+    --card-bg: #FFFFFF;
+    --divider: #E0E0E0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     font-size: 14px;
-    background-color: #ECEFF1;
+    background-color: var(--page-bg);
     margin: 0;
+    padding: 16px;
 }
-.khung-km {
-    width: 860px;
-    max-width: 95%;
-    background-color: #FFFFFF;
-    margin: 30px auto;
+
+.promo-card {
+    width: 100%;
+    max-width: 860px;
+    background-color: var(--card-bg);
+    margin: 24px auto;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
+
 header {
-    background-color: #C8102E;
-    color: #FFFFFF;
+    background-color: var(--primary);
+    color: var(--card-bg);
     padding: 14px;
     text-align: center;
 }
+
 header h1 {
     font-size: 22px;
     margin: 0;
 }
-.dai-phu {
-    background-color: #FBE3E8;
-    color: #C8102E;
+
+.subtitle-band {
+    background-color: var(--pink-bg);
+    color: var(--primary);
     font-weight: 700;
     padding: 7px;
     text-align: center;
 }
-.bo-cuc {
+
+.promo-body {
     display: grid;
     grid-template-columns: 1fr 1px 1fr;
-    gap: 20px;
+    gap: 22px;
     padding: 22px;
 }
-.vach-ngan {
-    background-color: #E0E0E0;
+
+.divider {
+    background-color: var(--divider);
 }
-.anh-san-pham {
+
+.product-image {
     float: right;
     width: 180px;
+    max-width: 100%;
     height: auto;
-    margin: 0 0 12px 12px;
+    margin: 0 0 10px 16px;
 }
+
 h2 {
-    color: #C8102E;
+    color: var(--primary);
     font-size: 16px;
     margin: 0 0 8px;
 }
+
 h2::before {
     content: "□ ";
 }
+
 ul {
     padding-left: 18px;
     margin: 0 0 16px;
     line-height: 1.6;
 }
+
 li {
     margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+    .promo-body {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 18px;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    .product-image {
+        float: none;
+        display: block;
+        margin: 0 auto 14px;
+    }
 }
