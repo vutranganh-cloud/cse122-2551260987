@@ -71,6 +71,19 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 05](ex05/index.html)
 
+### Bài 06 - Bảng danh sách Các món ngon Hà Nội
+
+Xây dựng trang bảng dữ liệu **Các món ngon Hà Nội** gồm 8 món với bố cục 2 cột, nền xen kẽ chẵn/lẻ và hiệu ứng hover.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<header>`, `<main>`, `<figure>`, `<figcaption>`, `<section>`, `<table>`, `<caption>`, `scope="col"`)
+- CSS Grid 2 cột (`220px 1fr`)
+- CSS Variables (`:root`)
+- `border-collapse: collapse`, `tbody tr:nth-child(even)` và hiệu ứng hover
+- Responsive Design & Media Queries
+
+Đường dẫn: [Xem mã nguồn bài 06](ex06/index.html)
+
 ## Folder Structure
 
 ```text
@@ -103,6 +116,12 @@ cse122-2551260987/
 │   │   └── style.css
 │   └── images/
 │       └── Rose.gif
+├── ex06/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── Bat.gif
 ├── .gitignore
 └── README.md
 ```
@@ -130,6 +149,7 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex03`: Trang giới thiệu Di sản Vịnh Hạ Long.
    - `ex04`: Trang giới thiệu thành phố Đà Nẵng.
    - `ex05`: Trang giới thiệu Công ty Hoa tươi Nhân Ái.
+   - `ex06`: Bảng danh sách Các món ngon Hà Nội.
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
