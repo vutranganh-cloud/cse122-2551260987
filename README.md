@@ -132,6 +132,18 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 10](ex10/index.html)
 
+### Bài 11 - Thư viện ảnh danh thắng Việt Nam
+
+Xây dựng thư viện ảnh giao diện tối hiển thị 6 danh thắng tiêu biểu của Việt Nam với lưới 3×2 đều nhau.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<main>`, `<header>`, `<section>`, `<figure>`, `<figcaption>`)
+- CSS Grid `repeat(3, 1fr)` và `object-fit: cover` (`height: 170px`)
+- CSS Variables (`:root`), hiệu ứng hover `transform` & `box-shadow`
+- Responsive Design (`@media` 3 → 2 → 1 cột)
+
+Đường dẫn: [Xem mã nguồn bài 11](ex11/index.html)
+
 ## Folder Structure
 
 ```text
@@ -196,6 +208,17 @@ cse122-2551260987/
 │   ├── index.html
 │   └── css/
 │       └── style.css
+├── ex11/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
 ├── .gitignore
 └── README.md
 ```
@@ -228,6 +251,7 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex08`: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?".
    - `ex09`: Trang Hồ sơ cá nhân trực tuyến (CV Online).
    - `ex10`: Biểu mẫu liên hệ khách hàng (HTML5 Form).
+   - `ex11`: Thư viện ảnh danh thắng Việt Nam.
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
