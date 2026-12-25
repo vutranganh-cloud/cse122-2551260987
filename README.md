@@ -120,6 +120,18 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 09](ex09/index.html)
 
+### Bài 10 - Biểu mẫu liên hệ khách hàng (HTML5 Form)
+
+Xây dựng biểu mẫu liên hệ khách hàng bằng HTML5 Form với bố cục lưới 2 cột, liên kết `label`/`input` chuẩn trợ năng và trạng thái `focus` nổi bật.
+
+Các kỹ thuật sử dụng:
+- HTML5 Form (`text`, `email`, `tel`, `select`, `textarea`, `checkbox`, `submit`, `reset`)
+- Thuộc tính trợ năng `aria-required`, `aria-describedby` và `required`
+- CSS Grid 2 cột (`1fr 1fr`), CSS Variables (`:root`) và `font: inherit`
+- Trạng thái `:focus` và Responsive Design (`@media`)
+
+Đường dẫn: [Xem mã nguồn bài 10](ex10/index.html)
+
 ## Folder Structure
 
 ```text
@@ -180,13 +192,17 @@ cse122-2551260987/
 │   ├── index.html
 │   └── css/
 │       └── style.css
+├── ex10/
+│   ├── index.html
+│   └── css/
+│       └── style.css
 ├── .gitignore
 └── README.md
 ```
 
 ## Technologies
 
-- HTML5
+- HTML5 & HTML5 Forms
 - CSS3
 - CSS Variables (`:root`)
 - Flexbox & CSS Grid
@@ -211,6 +227,7 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex07`: Chương trình khuyến mãi dầu gội Double Rich.
    - `ex08`: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?".
    - `ex09`: Trang Hồ sơ cá nhân trực tuyến (CV Online).
+   - `ex10`: Biểu mẫu liên hệ khách hàng (HTML5 Form).
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 ## Author
