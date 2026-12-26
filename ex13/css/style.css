@@ -1,0 +1,101 @@
+:root {
+    --page-bg: #f1f5f9;
+    --clock-bg: #000000;
+    --greeting-bg: #ffffff;
+    --greeting-color: #c62828;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: var(--page-bg);
+    margin: 0;
+    padding: 16px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clock-app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.clock {
+    background-color: var(--clock-bg);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 10px 14px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.clock img {
+    height: 52px;
+    width: auto;
+    display: block;
+}
+
+.colon {
+    transition: opacity 0.2s ease;
+}
+
+.colon.is-dim {
+    opacity: 0.25;
+}
+
+.greeting {
+    background-color: var(--greeting-bg);
+    color: var(--greeting-color);
+    font-style: italic;
+    font-size: 22px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    margin: 0;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 480px) {
+    .clock {
+        padding: 8px 10px;
+        gap: 2px;
+    }
+
+    .clock img {
+        height: 36px;
+    }
+
+    .greeting {
+        font-size: 18px;
+        padding: 8px 18px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0f172a;
+        --greeting-bg: #1e293b;
+        --greeting-color: #ef5350;
+    }
+}
