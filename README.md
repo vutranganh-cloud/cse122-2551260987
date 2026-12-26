@@ -158,13 +158,13 @@ Các kỹ thuật sử dụng:
 
 ### Bài 13 - Đồng hồ số điện tử thời gian thực
 
-Xây dựng đồng hồ số điện tử định dạng `hh:mm:ss` bằng ảnh LED `00.gif`–`09.gif` và `haicham.gif` tự động nhảy từng giây kèm lời chào theo giờ hệ thống.
+Xây dựng đồng hồ số điện tử định dạng `hh:mm:ss` bằng ảnh LED `00.gif`–`09.gif` và `haicham.gif` tự động nhảy từng giây kèm hộp lời chào nền trắng chữ đỏ (`#c62828`) theo giờ hệ thống.
 
 Các kỹ thuật sử dụng:
-- HTML5 Semantic (`<main>`, `<section>`, `aria-live="polite"`)
-- CSS Variables (`:root`), Flexbox, Responsive Design (`@media`) & Dark Mode
-- JavaScript ES6+: tách chữ số bằng `Math.floor(n / 10)` và `n % 10`
-- Cập nhật thời gian thực bằng `setInterval(updateClock, 1000)`
+- HTML5 Semantic (`<main>`, `<section>`, `aria-live="off"` trên đồng hồ, cập nhật `aria-label` khi `focus`)
+- CSS Variables (`:root`), Flexbox, Responsive Design (`@media`) & Dark Mode (giữ nguyên màu hộp lời chào theo đặc tả)
+- JavaScript ES6+: tách chữ số bằng `Math.floor(n / 10)` và `n % 10`, gom mảng lặp qua các cặp chữ số
+- Đồng bộ biên giây thực và cập nhật thời gian thực bằng `setInterval(updateClock, 1000)`
 
 Đường dẫn: [Xem mã nguồn bài 13](ex13/index.html)
 
@@ -281,7 +281,7 @@ cse122-2551260987/
 Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trình duyệt web. Để tải mã nguồn về máy:
 
 ```bash
-git clone [https://github.com/](https://github.com/)vutranganh-cloud/cse122-2551260987.git
+git clone [https://github.com/vutranganh-cloud/cse122-2551260987.git](https://github.com/vutranganh-cloud/cse122-2551260987.git)
 cd cse122-2551260987
 ```
 
@@ -310,8 +310,9 @@ Ví dụ chạy nhanh bằng `npx`:
 npx live-server ex13
 ```
 
-## Author
+## Author / Contact
 
-- Họ và tên: Vũ Trang Anh
-- Mã sinh viên: 2551260987
-- Lớp: 67TTNT1
+- **Họ và tên:** Vũ Trang Anh
+- **Mã sinh viên:** 2551260987
+- **Lớp:** 67TTNT1
+- **GitHub:** [https://github.com/vutranganh-cloud](https://github.com/vutranganh-cloud)
