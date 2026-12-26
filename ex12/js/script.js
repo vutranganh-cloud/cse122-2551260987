@@ -18,6 +18,10 @@ function getGreetingByHour(hour) {
     return 'Chào buổi tối!';
 }
 
+function updateGreeting() {
+    greetingEl.textContent = getGreetingByHour(new Date().getHours());
+}
+
 function showError(message) {
     errorEl.textContent = message;
     errorEl.hidden = false;
@@ -43,38 +47,67 @@ function renderCalendar(date) {
     inputYear.value = year;
 }
 
-function isValidCalendarDate(day, month, year) {
+function validateInput(dayRaw, monthRaw, yearRaw) {
+    if (dayRaw === '' || monthRaw === '' || yearRaw === '') {
+        return 'Vui lòng nhập đầy đủ Ngày, Tháng và Năm.';
+    }
+
+    const day = Number(dayRaw);
+    const month = Number(monthRaw);
+    const year = Number(yearRaw);
+
     if (!Number.isInteger(day) || !Number.isInteger(month) || !Number.isInteger(year)) {
-        return false;
+        return 'Ngày, tháng và năm phải là số nguyên.';
     }
-    if (year < 1900 || year > 2100 || month < 1 || month > 12 || day < 1 || day > 31) {
-        return false;
+    if (year < 1900 || year > 2100) {
+        return 'Năm phải nằm trong khoảng từ 1900 đến 2100.';
     }
+    if (month < 1 || month > 12) {
+        return 'Tháng phải nằm trong khoảng từ 1 đến 12.';
+    }
+    if (day < 1 || day > 31) {
+        return 'Ngày phải nằm trong khoảng từ 1 đến 31.';
+    }
+
     const testDate = new Date(year, month - 1, day);
-    return (
-        testDate.getFullYear() === year &&
-        testDate.getMonth() === month - 1 &&
-        testDate.getDate() === day
-    );
+    if (
+        testDate.getFullYear() !== year ||
+        testDate.getMonth() !== month - 1 ||
+        testDate.getDate() !== day
+    ) {
+        return `Ngày ${day}/${month}/${year} không tồn tại trong lịch.`;
+    }
+
+    return null;
 }
 
-// Khởi tạo theo ngày giờ hiện tại của máy tính
-const now = new Date();
-greetingEl.textContent = getGreetingByHour(now.getHours());
-renderCalendar(now);
+// Khởi tạo theo ngày giờ hiện tại
+updateGreeting();
+renderCalendar(new Date());
+
+// Tự cập nhật lời chào mỗi phút và khi quay lại tab
+setInterval(updateGreeting, 60000);
+document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) updateGreeting();
+});
+
+// Xóa thông báo lỗi ngay khi người dùng sửa dữ liệu
+form.addEventListener('input', clearError);
 
 form.addEventListener('submit', (event) => {
     event.preventDefault();
 
-    const day = Number(inputDay.value);
-    const month = Number(inputMonth.value);
-    const year = Number(inputYear.value);
+    const errorMessage = validateInput(
+        inputDay.value.trim(),
+        inputMonth.value.trim(),
+        inputYear.value.trim()
+    );
 
-    if (!isValidCalendarDate(day, month, year)) {
-        showError('Ngày, tháng hoặc năm không hợp lệ. Vui lòng kiểm tra lại.');
+    if (errorMessage) {
+        showError(errorMessage);
         return;
     }
 
     clearError();
-    renderCalendar(new Date(year, month - 1, day));
+    renderCalendar(new Date(Number(inputYear.value), Number(inputMonth.value) - 1, Number(inputDay.value)));
 });
