@@ -146,15 +146,27 @@ Các kỹ thuật sử dụng:
 
 ### Bài 12 - Ứng dụng In lịch tờ theo Ngày – Tháng – Năm
 
-Xây dựng ứng dụng mô phỏng tờ lịch bloc truyền thống kèm biểu mẫu tra cứu ngày/tháng/năm và lời chào tự động theo giờ thực tế.
+Xây dựng ứng dụng mô phỏng tờ lịch bloc truyền thống kèm biểu mẫu tra cứu ngày/tháng/năm (giới hạn năm từ `1900` đến `2100`) và lời chào tự động theo giờ thực tế.
 
 Các kỹ thuật sử dụng:
-- HTML5 Semantic (`<main>`, `<section>`, `<form>`, `aria-live="polite"`)
-- CSS Variables (`:root`), Flexbox & Responsive Design (`@media`)
+- HTML5 Semantic (`<main>`, `<section>`, `<form>`, `aria-live="polite"`, `aria-describedby`)
+- CSS Variables (`:root`), Flexbox, Dark Mode (`prefers-color-scheme`) & Responsive Design (`@media`)
 - JavaScript ES6+: `new Date()`, `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`
-- Xử lý sự kiện `submit`, chặn tải lại trang bằng `event.preventDefault()` và kiểm tra ngày hợp lệ
+- Xử lý sự kiện `submit`/`input`, `event.preventDefault()` và kiểm tra ngày hợp lệ theo lịch
 
 Đường dẫn: [Xem mã nguồn bài 12](ex12/index.html)
+
+### Bài 13 - Đồng hồ số điện tử thời gian thực
+
+Xây dựng đồng hồ số điện tử định dạng `hh:mm:ss` bằng ảnh LED `00.gif`–`09.gif` và `haicham.gif` tự động nhảy từng giây kèm lời chào theo giờ hệ thống.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<main>`, `<section>`, `aria-live="polite"`)
+- CSS Variables (`:root`), Flexbox, Responsive Design (`@media`) & Dark Mode
+- JavaScript ES6+: tách chữ số bằng `Math.floor(n / 10)` và `n % 10`
+- Cập nhật thời gian thực bằng `setInterval(updateClock, 1000)`
+
+Đường dẫn: [Xem mã nguồn bài 13](ex13/index.html)
 
 ## Folder Structure
 
@@ -239,6 +251,15 @@ cse122-2551260987/
 │   │   └── script.js
 │   └── images/
 │       └── Nen.gif
+├── ex13/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── 00.gif ... 09.gif
+│       └── haicham.gif
 ├── .gitignore
 └── README.md
 ```
@@ -253,10 +274,16 @@ cse122-2551260987/
 - CSS Transforms & Transitions
 - Pseudo-elements (`::first-letter`, `::before`)
 - Responsive Web Design & Media Queries
+- Dark Mode (`prefers-color-scheme`)
 
 ## Installation
 
-Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trình duyệt web.
+Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trình duyệt web. Để tải mã nguồn về máy:
+
+```bash
+git clone [https://github.com/](https://github.com/)<username>/cse122-2551260987.git
+cd cse122-2551260987
+```
 
 ## Usage
 
@@ -274,7 +301,14 @@ Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trì
    - `ex10`: Biểu mẫu liên hệ khách hàng (HTML5 Form).
    - `ex11`: Thư viện ảnh danh thắng Việt Nam.
    - `ex12`: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm.
+   - `ex13`: Đồng hồ số điện tử thời gian thực.
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
+
+Ví dụ chạy nhanh bằng `npx`:
+
+```bash
+npx live-server ex13
+```
 
 ## Author
 
