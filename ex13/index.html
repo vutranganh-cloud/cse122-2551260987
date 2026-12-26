@@ -6,24 +6,25 @@
     <meta name="description" content="Đồng hồ số điện tử thời gian thực (hh:mm:ss) sử dụng ảnh GIF và setInterval kèm lời chào theo giờ hệ thống.">
     <title>Bài 13: Đồng hồ số điện tử thời gian thực</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
 <body>
     <main class="clock-app">
         <h1 class="sr-only">Đồng hồ số điện tử thời gian thực</h1>
 
-        <section class="clock" id="clock" aria-label="Đồng hồ thời gian thực">
-            <img id="h1" src="images/00.gif" alt="0" height="52">
-            <img id="h2" src="images/00.gif" alt="0" height="52">
-            <img class="colon" id="c1" src="images/haicham.gif" alt=":" height="52">
-            <img id="m1" src="images/00.gif" alt="0" height="52">
-            <img id="m2" src="images/00.gif" alt="0" height="52">
-            <img class="colon" id="c2" src="images/haicham.gif" alt=":" height="52">
-            <img id="s1" src="images/00.gif" alt="0" height="52">
-            <img id="s2" src="images/00.gif" alt="0" height="52">
+        <section class="clock" id="clock" tabindex="0" aria-live="off" aria-label="Đồng hồ số điện tử thời gian thực">
+            <img id="h1" src="images/00.gif" alt="0" width="32" height="52">
+            <img id="h2" src="images/00.gif" alt="0" width="32" height="52">
+            <img class="colon" id="c1" src="images/haicham.gif" alt=":" width="16" height="52">
+            <img id="m1" src="images/00.gif" alt="0" width="32" height="52">
+            <img id="m2" src="images/00.gif" alt="0" width="32" height="52">
+            <img class="colon" id="c2" src="images/haicham.gif" alt=":" width="16" height="52">
+            <img id="s1" src="images/00.gif" alt="0" width="32" height="52">
+            <img id="s2" src="images/00.gif" alt="0" width="32" height="52">
         </section>
 
         <p class="greeting" id="greeting" aria-live="polite">Chào buổi sáng!</p>
     </main>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
