@@ -42,6 +42,7 @@ function createWonderCard(item, index) {
     img.alt = item.title;
     img.width = 320;
     img.height = 150;
+    img.loading = 'lazy';
 
     const body = document.createElement('div');
     body.className = 'wonder-body';
