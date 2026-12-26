@@ -95,7 +95,5 @@ body {
 @media (prefers-color-scheme: dark) {
     :root {
         --page-bg: #0f172a;
-        --greeting-bg: #1e293b;
-        --greeting-color: #ef5350;
     }
 }
