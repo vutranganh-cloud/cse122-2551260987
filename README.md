@@ -281,7 +281,7 @@ cse122-2551260987/
 Không yêu cầu cài đặt thư viện hay phần mềm bổ sung ngoài trình duyệt web. Để tải mã nguồn về máy:
 
 ```bash
-git clone [https://github.com/](https://github.com/)<username>/cse122-2551260987.git
+git clone [https://github.com/](https://github.com/)vutranganh-cloud/cse122-2551260987.git
 cd cse122-2551260987
 ```
 
