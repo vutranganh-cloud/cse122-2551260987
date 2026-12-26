@@ -168,6 +168,17 @@ Các kỹ thuật sử dụng:
 
 Đường dẫn: [Xem mã nguồn bài 13](ex13/index.html)
 
+### Bài 14 - Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam"
+
+Xây dựng trang giới thiệu 6 kỳ quan thiên nhiên Việt Nam dạng lưới 3×2, dữ liệu thẻ được kết xuất động từ mảng đối tượng JavaScript.
+
+Các kỹ thuật sử dụng:
+- HTML5 Semantic (`<main>`, `<header>`, `<section>`, `<article>`)
+- CSS Grid (`repeat(3, 1fr)`), CSS Variables (`:root`), hiệu ứng hover và Responsive Design (`@media` 3 → 2 → 1 cột)
+- JavaScript ES6+: kết xuất giao diện từ mảng đối tượng bằng DOM API (`createElement`, `DocumentFragment`)
+
+Đường dẫn: [Xem mã nguồn bài 14](ex14/index.html)
+
 ## Folder Structure
 
 ```text
@@ -260,6 +271,19 @@ cse122-2551260987/
 │   └── images/
 │       ├── 00.gif ... 09.gif
 │       └── haicham.gif
+├── ex14/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
 ├── .gitignore
 └── README.md
 ```
@@ -302,12 +326,13 @@ cd cse122-2551260987
    - `ex11`: Thư viện ảnh danh thắng Việt Nam.
    - `ex12`: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm.
    - `ex13`: Đồng hồ số điện tử thời gian thực.
+   - `ex14`: Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam".
 3. Mở tệp `index.html` bằng trình duyệt web hoặc tiện ích **Live Server**.
 
 Ví dụ chạy nhanh bằng `npx`:
 
 ```bash
-npx live-server ex13
+npx live-server ex14
 ```
 
 ## Author / Contact
