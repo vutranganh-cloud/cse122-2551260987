@@ -1,14 +1,12 @@
 const clockEl = document.querySelector('#clock');
 const greetingEl = document.querySelector('#greeting');
 
-const h1 = document.querySelector('#h1');
-const h2 = document.querySelector('#h2');
-const m1 = document.querySelector('#m1');
-const m2 = document.querySelector('#m2');
-const s1 = document.querySelector('#s1');
-const s2 = document.querySelector('#s2');
-const c1 = document.querySelector('#c1');
-const c2 = document.querySelector('#c2');
+const digitPairs = [
+    [document.querySelector('#h1'), document.querySelector('#h2')],
+    [document.querySelector('#m1'), document.querySelector('#m2')],
+    [document.querySelector('#s1'), document.querySelector('#s2')]
+];
+const colons = [document.querySelector('#c1'), document.querySelector('#c2')];
 
 function getDigitSrc(digit) {
     return `images/0${digit}.gif`;
@@ -28,34 +26,39 @@ function setDigit(imgEl, digit) {
     }
 }
 
-function updateClock() {
-    const now = new Date();
-    const hours = now.getHours();
-    const minutes = now.getMinutes();
-    const seconds = now.getSeconds();
-
-    setDigit(h1, Math.floor(hours / 10));
-    setDigit(h2, hours % 10);
-    setDigit(m1, Math.floor(minutes / 10));
-    setDigit(m2, minutes % 10);
-    setDigit(s1, Math.floor(seconds / 10));
-    setDigit(s2, seconds % 10);
-
-    // Nhấp nháy dấu hai chấm theo từng giây
-    const isDim = seconds % 2 === 1;
-    c1.classList.toggle('is-dim', isDim);
-    c2.classList.toggle('is-dim', isDim);
-
-    // Cập nhật mô tả thời gian cho trình đọc màn hình
-    const hh = String(hours).padStart(2, '0');
-    const mm = String(minutes).padStart(2, '0');
-    const ss = String(seconds).padStart(2, '0');
-    clockEl.setAttribute('aria-label', `Đồng hồ hiện tại: ${hh}:${mm}:${ss}`);
-
-    // Cập nhật lời chào theo buổi
-    greetingEl.textContent = getGreetingByHour(hours);
+function formatCurrentTime(date) {
+    const pad = (n) => String(n).padStart(2, '0');
+    return `${pad(date.getHours())}:${pad(date.getMinutes())}:${pad(date.getSeconds())}`;
 }
 
-// Chạy ngay khi tải trang rồi lặp lại mỗi giây
+function updateClock() {
+    const now = new Date();
+    const parts = [now.getHours(), now.getMinutes(), now.getSeconds()];
+
+    parts.forEach((value, idx) => {
+        const [tensEl, onesEl] = digitPairs[idx];
+        setDigit(tensEl, Math.floor(value / 10));
+        setDigit(onesEl, value % 10);
+    });
+
+    const isDim = parts[2] % 2 === 1;
+    colons.forEach((colon) => colon.classList.toggle('is-dim', isDim));
+
+    const newGreeting = getGreetingByHour(parts[0]);
+    if (greetingEl.textContent !== newGreeting) {
+        greetingEl.textContent = newGreeting;
+    }
+}
+
+// Chỉ cập nhật aria-label khi người dùng focus vào đồng hồ để tránh đọc lặp mỗi giây
+clockEl.addEventListener('focus', () => {
+    clockEl.setAttribute('aria-label', `Đồng hồ hiện tại: ${formatCurrentTime(new Date())}`);
+});
+
+// Đồng bộ với biên giây thực rồi tiếp tục bằng setInterval mỗi 1000ms
 updateClock();
-setInterval(updateClock, 1000);
+const msUntilNextSecond = 1000 - (Date.now() % 1000);
+setTimeout(() => {
+    updateClock();
+    setInterval(updateClock, 1000);
+}, msUntilNextSecond);
