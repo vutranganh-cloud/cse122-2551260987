@@ -14,7 +14,7 @@ cd cse122-2551260987
 Mở trực tiếp tệp `index.html` trong thư mục bài tương ứng hoặc chạy bằng `live-server`:
 
 ```bash
-npx live-server ex27
+npx live-server ex28
 ```
 
 ## Exercises
@@ -48,6 +48,7 @@ npx live-server ex27
 | ex25 | Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 | `ex25/index.html` |
 | ex26 | Form đăng ký CLB Lập trình Web | HTML5, CSS3, Bootstrap 6, JS | `ex26/index.html` |
 | ex27 | Danh lam thắng cảnh (Card, Dialog, Accordion) | HTML5, CSS3, Bootstrap 6, JS | `ex27/index.html` |
+| ex28 | Trình chiếu ảnh Carousel & Tabs | HTML5, CSS3, Bootstrap 6 | `ex28/index.html` |
 
 ## Folder Structure
 
@@ -55,17 +56,15 @@ npx live-server ex27
 cse122-2551260987/
 ├── .gitignore
 ├── README.md
-├── ex01/ ... ex26/
-└── ex27/
+├── ex01/ ... ex27/
+└── ex28/
     ├── index.html
     ├── css/
     │   └── style.css
-    ├── js/
-    │   └── script.js
     └── images/
+        ├── 1-vinh-ha-long.jpg
         ├── 2-son-doong.jpg
-        ├── 5-mekong.jpg
-        └── 6-phong-nha.jpg
+        └── 3-thac-ban-gioc.jpg
 ```
 
 ## Technologies
@@ -74,7 +73,7 @@ cse122-2551260987/
 - CSS3 (Variables, Flexbox, Grid, Grid Areas, Filter, Transform, Transition, Responsive, Dark Mode)
 - SVG Filter (`feTurbulence`, `feDisplacementMap`)
 - JavaScript ES6+ (ES Modules, DOM API, Event Handling, RPN, localStorage)
-- Bootstrap 6.0.0-alpha.2 (Drawer Navbar, Grid 12 cột, Card, Dialog, Accordion, Form Field)
+- Bootstrap 6.0.0-alpha.2 (Drawer Navbar, Grid 12 cột, Card, Dialog, Accordion, Carousel, Nav Pills)
 
 ## Author / Contact
 
