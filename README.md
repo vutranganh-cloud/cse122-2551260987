@@ -1,6 +1,6 @@
 # CSE122 - Phát triển ứng dụng web cơ bản
 
-Repository lưu trữ 15 bài tập thực hành học phần **Phát triển ứng dụng web cơ bản** (HTML5, CSS3, JavaScript ES6+).
+Repository lưu trữ 16 bài tập thực hành học phần **Phát triển ứng dụng web cơ bản** (HTML5, CSS3, JavaScript ES6+).
 
 ## Installation
 
@@ -16,10 +16,10 @@ cd cse122-2551260987
 Mở trực tiếp `exNN/index.html` bằng trình duyệt web, tiện ích **Live Server** trong VS Code, hoặc chạy nhanh bằng `npx`:
 
 ```bash
-npx live-server ex15
+npx live-server ex16
 ```
 
-## Exercises (`ex01` – `ex15`)
+## Exercises (`ex01` – `ex16`)
 
 | Bài | Chủ đề | Kỹ thuật chính | Mã nguồn |
 |---|---|---|---|
@@ -37,16 +37,17 @@ npx live-server ex15
 | **ex12** | In lịch tờ Ngày – Tháng – Năm | `new Date()`, `Intl.DateTimeFormat('vi-VN')`, validate | [index.html](ex12/index.html) |
 | **ex13** | Đồng hồ số thời gian thực | Ảnh LED GIF, `Math.floor`/`%`, `setInterval`, lời chào | [index.html](ex13/index.html) |
 | **ex14** | 6 Kỳ quan thiên nhiên Việt Nam | Render DOM từ mảng JS, `loading="lazy"`, Dark Mode | [index.html](ex14/index.html) |
-| **ex15** | Máy tính bỏ túi (Calculator) | Grid 4 cột, thuật toán RPN an toàn (không `eval()`), phím tắt | [index.html](ex15/index.html) |
+| **ex15** | Máy tính bỏ túi (Calculator) | Grid 4×5, thuật toán RPN an toàn (không `eval()`), phím tắt | [index.html](ex15/index.html) |
+| **ex16** | Danh sách việc cần làm (To-do) | Quản lý mảng state, thêm/xoá/toggle, đếm tự động, `localStorage` | [index.html](ex16/index.html) |
 
 ## Folder Structure
 
 ```text
 cse122-2551260987/
-├── ex01/ ... ex15/
+├── ex01/ ... ex16/
 │   ├── index.html
 │   ├── css/style.css
-│   ├── js/script.js    (ex12 – ex15)
+│   ├── js/script.js    (ex12 – ex16)
 │   └── images/         (bài có hình ảnh)
 ├── .gitignore
 └── README.md
