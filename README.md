@@ -1,6 +1,6 @@
 # CSE122 - Phát triển ứng dụng web cơ bản
 
-Repository lưu trữ 16 bài tập thực hành học phần **Phát triển ứng dụng web cơ bản** (HTML5, CSS3, JavaScript ES6+).
+Repository lưu trữ 17 bài tập thực hành học phần **Phát triển ứng dụng web cơ bản** (HTML5, CSS3, JavaScript ES6+).
 
 ## Installation
 
@@ -16,10 +16,10 @@ cd cse122-2551260987
 Mở trực tiếp `exNN/index.html` bằng trình duyệt web, tiện ích **Live Server** trong VS Code, hoặc chạy nhanh bằng `npx`:
 
 ```bash
-npx live-server ex16
+npx live-server ex17
 ```
 
-## Exercises (`ex01` – `ex16`)
+## Exercises (`ex01` – `ex17`)
 
 | Bài | Chủ đề | Kỹ thuật chính | Mã nguồn |
 |---|---|---|---|
@@ -39,15 +39,16 @@ npx live-server ex16
 | **ex14** | 6 Kỳ quan thiên nhiên Việt Nam | Render DOM từ mảng JS, `loading="lazy"`, Dark Mode | [index.html](ex14/index.html) |
 | **ex15** | Máy tính bỏ túi (Calculator) | Grid 4×5, thuật toán RPN an toàn (không `eval()`), phím tắt | [index.html](ex15/index.html) |
 | **ex16** | Danh sách việc cần làm (To-do) | Quản lý mảng state, thêm/xoá/toggle, đếm tự động, `localStorage` | [index.html](ex16/index.html) |
+| **ex17** | Kiểm tra biểu mẫu (Form Validation) | Regex email, so khớp mật khẩu, phản hồi trực quan xanh/đỏ | [index.html](ex17/index.html) |
 
 ## Folder Structure
 
 ```text
 cse122-2551260987/
-├── ex01/ ... ex16/
+├── ex01/ ... ex17/
 │   ├── index.html
 │   ├── css/style.css
-│   ├── js/script.js    (ex12 – ex16)
+│   ├── js/script.js    (ex12 – ex17)
 │   └── images/         (bài có hình ảnh)
 ├── .gitignore
 └── README.md
