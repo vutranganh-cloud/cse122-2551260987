@@ -1,10 +1,8 @@
 # CSE122 - Phát triển ứng dụng web cơ bản
 
-Repository lưu trữ 18 bài tập thực hành học phần **Phát triển ứng dụng web cơ bản** (HTML5, CSS3, JavaScript ES6+).
+Kho bài tập thực hành môn **CSE122** của sinh viên **Vũ Trang Anh** (MSSV: `2551260987`, Lớp: `67TTNT1`).
 
 ## Installation
-
-Không cần cài đặt thư viện bổ sung. Tải mã nguồn về máy:
 
 ```bash
 git clone [https://github.com/vutranganh-cloud/cse122-2551260987.git](https://github.com/vutranganh-cloud/cse122-2551260987.git)
@@ -13,55 +11,64 @@ cd cse122-2551260987
 
 ## Usage
 
-Mở trực tiếp `exNN/index.html` bằng trình duyệt web, tiện ích **Live Server** trong VS Code, hoặc chạy nhanh bằng `npx`:
+Mở trực tiếp tệp `index.html` trong thư mục bài tương ứng hoặc chạy bằng `live-server`:
 
 ```bash
-npx live-server ex18
+npx live-server ex25
 ```
 
-## Exercises (`ex01` – `ex18`)
+## Exercises
 
-| Bài | Chủ đề | Kỹ thuật chính | Mã nguồn |
-|---|---|---|---|
-| **ex01** | Trang thơ Bốn mùa | Semantic HTML5, CSS Variables, Flexbox, Responsive | [index.html](ex01/index.html) |
-| **ex02** | Hành trình Trung Hoa | Linear Gradient, Text Shadow, Float, Responsive | [index.html](ex02/index.html) |
-| **ex03** | Di sản Vịnh Hạ Long | Sapo, Drop Cap (`::first-letter`), Float, Responsive | [index.html](ex03/index.html) |
-| **ex04** | Thành phố Đà Nẵng | Banner `object-fit`, `transform: scale()`, Drop Cap | [index.html](ex04/index.html) |
-| **ex05** | Hoa tươi Nhân Ái | CSS Grid 2 cột, `list-style` (`square`/`circle`) | [index.html](ex05/index.html) |
-| **ex06** | Các món ngon Hà Nội | Semantic `<table>`, `scope="col"`, zebra rows, hover | [index.html](ex06/index.html) |
-| **ex07** | Khuyến mãi Double Rich | Dải tiêu đề kép, Grid phân cách dọc, Float ảnh | [index.html](ex07/index.html) |
-| **ex08** | Cổng tin "Ai? Cái gì? Ở đâu?" | Sidebar `<nav>`, neo nội bộ, `scroll-behavior: smooth` | [index.html](ex08/index.html) |
-| **ex09** | CV Online | Initials Avatar (`border-radius: 50%`), Skill chips | [index.html](ex09/index.html) |
-| **ex10** | Biểu mẫu liên hệ (Form) | HTML5 Form, ARIA (`aria-required`/`aria-describedby`) | [index.html](ex10/index.html) |
-| **ex11** | Thư viện ảnh Việt Nam | Dark UI, `<figure>`/`<figcaption>`, Grid 3×2, hover | [index.html](ex11/index.html) |
-| **ex12** | In lịch tờ Ngày – Tháng – Năm | `new Date()`, `Intl.DateTimeFormat('vi-VN')`, validate | [index.html](ex12/index.html) |
-| **ex13** | Đồng hồ số thời gian thực | Ảnh LED GIF, `Math.floor`/`%`, `setInterval`, lời chào | [index.html](ex13/index.html) |
-| **ex14** | 6 Kỳ quan thiên nhiên Việt Nam | Render DOM từ mảng JS, `loading="lazy"`, Dark Mode | [index.html](ex14/index.html) |
-| **ex15** | Máy tính bỏ túi (Calculator) | Grid 4×5, thuật toán RPN an toàn (không `eval()`), phím tắt | [index.html](ex15/index.html) |
-| **ex16** | Danh sách việc cần làm (To-do) | Quản lý mảng state, thêm/xoá/toggle, đếm tự động, `localStorage` | [index.html](ex16/index.html) |
-| **ex17** | Kiểm tra biểu mẫu (Form Validation) | Regex email, so khớp mật khẩu, phản hồi trực quan xanh/đỏ | [index.html](ex17/index.html) |
-| **ex18** | Bài viết "Bông điên điển" | Grid `2fr 1fr`, `p:first-of-type::first-letter`, `<aside>` `columns: 2` | [index.html](ex18/index.html) |
+| Bài | Chủ đề | Công nghệ chính | Đường dẫn |
+| --- | --- | --- | --- |
+| ex01 | Trang thơ Bốn mùa | HTML5, CSS3 | `ex01/index.html` |
+| ex02 | Hành trình Trung Hoa | HTML5, CSS3 | `ex02/index.html` |
+| ex03 | Di sản Vịnh Hạ Long | HTML5, CSS3 (Drop Cap, Float) | `ex03/index.html` |
+| ex04 | Thành phố Đà Nẵng | HTML5, CSS3 (Hover Scale) | `ex04/index.html` |
+| ex05 | Công ty Hoa tươi Nhân Ái | HTML5, CSS3 (List, Semantic) | `ex05/index.html` |
+| ex06 | Các món ngon Hà Nội | HTML5, CSS3 (Table) | `ex06/index.html` |
+| ex07 | Khuyến mãi Double Rich | HTML5, CSS3 (Layout, Typography) | `ex07/index.html` |
+| ex08 | Cổng thông tin Ai? Cái gì? Ở đâu? | HTML5, CSS3 (Anchor, Layout) | `ex08/index.html` |
+| ex09 | CV Online | HTML5, CSS3 (Grid/Flex) | `ex09/index.html` |
+| ex10 | Biểu mẫu liên hệ HTML5 | HTML5 Form, CSS3 | `ex10/index.html` |
+| ex11 | Thư viện ảnh Việt Nam | HTML5, CSS3 Grid | `ex11/index.html` |
+| ex12 | In lịch tờ Ngày - Tháng - Năm | HTML5, CSS3, JavaScript | `ex12/index.html` |
+| ex13 | Đồng hồ số thời gian thực | HTML5, CSS3, JavaScript | `ex13/index.html` |
+| ex14 | 6 Kỳ quan thiên nhiên Việt Nam | HTML5, CSS3 Grid, DOM JS | `ex14/index.html` |
+| ex15 | Máy tính bỏ túi (Calculator) | HTML5, CSS3 Grid, JS (RPN) | `ex15/index.html` |
+| ex16 | Quản lý việc cần làm (To-do List) | HTML5, CSS3, JS, localStorage | `ex16/index.html` |
+| ex17 | Kiểm tra biểu mẫu (Form Validation) | HTML5, CSS3, JS Regex | `ex17/index.html` |
+| ex18 | Bông điên điển & Ẩm thực 2 cột | HTML5, CSS3 Grid, Multi-column | `ex18/index.html` |
+| ex25 | Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 | `ex25/index.html` |
 
 ## Folder Structure
 
 ```text
 cse122-2551260987/
-├── ex01/ ... ex18/
-│   ├── index.html
-│   ├── css/style.css
-│   ├── js/script.js    (ex12 – ex17)
-│   └── images/         (bài có hình ảnh)
 ├── .gitignore
-└── README.md
+├── README.md
+├── ex01/ ... ex18/
+└── ex25/
+    ├── index.html
+    ├── css/
+    │   └── style.css
+    └── images/
+        ├── 1-vinh-ha-long.jpg
+        ├── 3-thac-ban-gioc.jpg
+        └── 4-fansipan.jpg
 ```
 
 ## Technologies
 
-HTML5 · CSS3 (Variables, Flexbox, Grid, Multi-column, Transforms, Responsive `@media`, Dark Mode) · JavaScript (ES6+)
+- HTML5 (Semantic, Accessibility, Form Validation)
+- CSS3 (Variables, Flexbox, Grid, Responsive, Dark Mode)
+- JavaScript ES6+ (DOM API, Event Handling, RPN, localStorage)
+- Bootstrap 6.0.0-alpha.2 (Drawer Navbar, Grid 12 cột, Utilities)
 
 ## Author / Contact
 
-- **Họ và tên:** Vũ Trang Anh
-- **Mã sinh viên:** 2551260987
-- **Lớp:** 67TTNT1
+- **Sinh viên:** Vũ Trang Anh
+- **MSSV:** `2551260987`
+- **Lớp:** `67TTNT1`
 - **GitHub:** https://github.com/vutranganh-cloud
+- **Repository:** https://github.com/vutranganh-cloud/cse122-2551260987
