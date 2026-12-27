@@ -14,7 +14,7 @@ cd cse122-2551260987
 Mở trực tiếp tệp `index.html` trong thư mục bài tương ứng hoặc chạy bằng `live-server`:
 
 ```bash
-npx live-server ex22
+npx live-server ex23
 ```
 
 ## Exercises
@@ -43,6 +43,7 @@ npx live-server ex22
 | ex20 | Phòng thí nghiệm hiệu ứng ảnh | HTML5, CSS3 Filter, SVG, JS | `ex20/index.html` |
 | ex21 | Cổng thông tin 4 vùng (Grid Areas) | HTML5, CSS3 Grid Areas | `ex21/index.html` |
 | ex22 | Chuyển đổi giao diện Sáng / Tối | HTML5, CSS Variables, JS | `ex22/index.html` |
+| ex23 | Thư viện ảnh hiệu ứng Hover Zoom | HTML5, CSS3 Grid, Transition | `ex23/index.html` |
 | ex25 | Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 | `ex25/index.html` |
 
 ## Folder Structure
@@ -51,13 +52,18 @@ npx live-server ex22
 cse122-2551260987/
 ├── .gitignore
 ├── README.md
-├── ex01/ ... ex21/
-├── ex22/
+├── ex01/ ... ex22/
+├── ex23/
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
 └── ex25/
     ├── index.html
     ├── css/
@@ -71,7 +77,7 @@ cse122-2551260987/
 ## Technologies
 
 - HTML5 (Semantic, Accessibility, Form Validation)
-- CSS3 (Variables, Flexbox, Grid, Grid Areas, Filter, Transform, Responsive, Dark Mode)
+- CSS3 (Variables, Flexbox, Grid, Grid Areas, Filter, Transform, Transition, Responsive, Dark Mode)
 - SVG Filter (`feTurbulence`, `feDisplacementMap`)
 - JavaScript ES6+ (DOM API, Event Handling, RPN, localStorage)
 - Bootstrap 6.0.0-alpha.2 (Drawer Navbar, Grid 12 cột, Utilities)
