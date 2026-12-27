@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bố cục cổng thông tin 4 vùng Hệ thống bài tập Lập trình Web xây dựng bằng CSS Grid Areas thay thế frameset.">
+  <title>Hệ thống bài tập Lập trình Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="portal-layout">
+    <header class="banner">
+      <img
+        src="images/LogoTT.gif"
+        alt="Logo Trung tâm Tin học"
+        class="banner-logo"
+        width="48"
+        height="48"
+      >
+      <h1>Hệ thống bài tập Lập trình Web</h1>
+    </header>
+
+    <nav class="side-menu" aria-label="Danh mục bài tập">
+      <ul>
+        <li><a href="#html-section" aria-current="page">Ngôn ngữ HTML</a></li>
+        <li><a href="#js-section">Ngôn ngữ JavaScript</a></li>
+        <li><a href="#objects-section">Các đối tượng trong JavaScript</a></li>
+        <li><a href="#css-section">CSS và bố cục hiện đại</a></li>
+      </ul>
+    </nav>
+
+    <main class="main-content" id="html-section">
+      <h2>Bài tập HTML cơ bản</h2>
+
+      <div class="yellow-box" role="navigation" aria-label="Bài tập xử lý chuỗi">
+        <ul class="sub-menu">
+          <li><a href="#dao-chuoi">Đảo chuỗi</a></li>
+          <li><a href="#phan-tich-chuoi">Phân tích chuỗi</a></li>
+          <li><a href="#tim-thay-the">Tìm và thay thế</a></li>
+        </ul>
+      </div>
+
+      <section class="content-panel" aria-label="Nội dung bài tập">
+        <p>Thiết kế trang web có nội dung như sau:</p>
+        <div class="demo-preview">
+          <p>Trung Tâm Tin học - ĐH KHTN</p>
+          <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+        </div>
+      </section>
+    </main>
+
+    <aside class="ad-sidebar" aria-label="Quảng cáo">
+      <img
+        src="images/Qcao01.gif"
+        alt="Quảng cáo 1"
+        width="160"
+        height="160"
+        loading="lazy"
+      >
+      <img
+        src="images/Qcao02.gif"
+        alt="Quảng cáo 2"
+        width="160"
+        height="160"
+        loading="lazy"
+      >
+    </aside>
+  </div>
+</body>
+</html>
