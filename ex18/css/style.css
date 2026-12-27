@@ -1,0 +1,167 @@
+:root {
+    --orange: #E65100;
+    --green: #2E7D32;
+    --green-bg: #f4fbf4;
+    --page-bg: #fdfaf5;
+    --card-bg: #ffffff;
+    --text: #222222;
+    --muted: #555555;
+    --border-soft: #e5e7eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 15px;
+    line-height: 1.7;
+    background-color: var(--page-bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px;
+}
+
+.page {
+    width: 100%;
+    max-width: 820px;
+    margin: 0 auto;
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    padding: 28px 32px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06);
+}
+
+header {
+    margin-bottom: 18px;
+}
+
+h1 {
+    color: var(--orange);
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1.25;
+    margin: 0;
+}
+
+h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.article-text p {
+    margin: 0 0 14px;
+    text-align: justify;
+}
+
+.article-text p:last-child {
+    margin-bottom: 0;
+}
+
+.article-grid p:first-of-type::first-letter {
+    color: var(--orange);
+    font-size: 3rem;
+    font-weight: bold;
+    float: left;
+    line-height: 0.85;
+    padding: 0.1rem 0.35rem 0 0;
+}
+
+.article-image {
+    margin: 0;
+}
+
+.article-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.side-box {
+    border: 2px solid var(--green);
+    background-color: var(--green-bg);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 20px;
+}
+
+.side-box h2 {
+    color: var(--green);
+    font-size: 16px;
+    font-style: italic;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.side-box ul {
+    columns: 2;
+    column-gap: 32px;
+    margin: 0;
+    padding-left: 20px;
+    line-height: 1.85;
+}
+
+.side-box li {
+    break-inside: avoid;
+}
+
+footer {
+    margin-top: 22px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-soft);
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    .page {
+        padding: 20px 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .article-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .article-image img {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .side-box ul {
+        columns: 1;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --orange: #fb8c00;
+        --green: #66bb6a;
+        --green-bg: #132a17;
+        --page-bg: #0f172a;
+        --card-bg: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border-soft: #334155;
+    }
+}
