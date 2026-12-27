@@ -14,7 +14,7 @@ cd cse122-2551260987
 Mở trực tiếp tệp `index.html` trong thư mục bài tương ứng hoặc chạy bằng `live-server`:
 
 ```bash
-npx live-server ex20
+npx live-server ex21
 ```
 
 ## Exercises
@@ -41,6 +41,7 @@ npx live-server ex20
 | ex18 | Bông điên điển & Ẩm thực 2 cột | HTML5, CSS3 Grid, Multi-column | `ex18/index.html` |
 | ex19 | Mũi Né – Huyền bí và quyến rũ | HTML5, CSS3 Grid, Text Shadow | `ex19/index.html` |
 | ex20 | Phòng thí nghiệm hiệu ứng ảnh | HTML5, CSS3 Filter, SVG, JS | `ex20/index.html` |
+| ex21 | Cổng thông tin 4 vùng (Grid Areas) | HTML5, CSS3 Grid Areas | `ex21/index.html` |
 | ex25 | Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 | `ex25/index.html` |
 
 ## Folder Structure
@@ -49,15 +50,16 @@ npx live-server ex20
 cse122-2551260987/
 ├── .gitignore
 ├── README.md
-├── ex01/ ... ex19/
-├── ex20/
+├── ex01/ ... ex20/
+├── ex21/
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   ├── js/
-│   │   └── script.js
 │   └── images/
-│       └── hoahong.gif
+│       ├── LogoTT.gif
+│       ├── Nen_banner.jpg
+│       ├── Qcao01.gif
+│       └── Qcao02.gif
 └── ex25/
     ├── index.html
     ├── css/
@@ -71,7 +73,7 @@ cse122-2551260987/
 ## Technologies
 
 - HTML5 (Semantic, Accessibility, Form Validation)
-- CSS3 (Variables, Flexbox, Grid, Filter, Transform, Responsive, Dark Mode)
+- CSS3 (Variables, Flexbox, Grid, Grid Areas, Filter, Transform, Responsive, Dark Mode)
 - SVG Filter (`feTurbulence`, `feDisplacementMap`)
 - JavaScript ES6+ (DOM API, Event Handling, RPN, localStorage)
 - Bootstrap 6.0.0-alpha.2 (Drawer Navbar, Grid 12 cột, Utilities)
