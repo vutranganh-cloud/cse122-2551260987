@@ -14,7 +14,7 @@ cd cse122-2551260987
 Mở trực tiếp tệp `index.html` trong thư mục bài tương ứng hoặc chạy bằng `live-server`:
 
 ```bash
-npx live-server ex21
+npx live-server ex22
 ```
 
 ## Exercises
@@ -42,6 +42,7 @@ npx live-server ex21
 | ex19 | Mũi Né – Huyền bí và quyến rũ | HTML5, CSS3 Grid, Text Shadow | `ex19/index.html` |
 | ex20 | Phòng thí nghiệm hiệu ứng ảnh | HTML5, CSS3 Filter, SVG, JS | `ex20/index.html` |
 | ex21 | Cổng thông tin 4 vùng (Grid Areas) | HTML5, CSS3 Grid Areas | `ex21/index.html` |
+| ex22 | Chuyển đổi giao diện Sáng / Tối | HTML5, CSS Variables, JS | `ex22/index.html` |
 | ex25 | Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 | `ex25/index.html` |
 
 ## Folder Structure
@@ -50,16 +51,13 @@ npx live-server ex21
 cse122-2551260987/
 ├── .gitignore
 ├── README.md
-├── ex01/ ... ex20/
-├── ex21/
+├── ex01/ ... ex21/
+├── ex22/
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── images/
-│       ├── LogoTT.gif
-│       ├── Nen_banner.jpg
-│       ├── Qcao01.gif
-│       └── Qcao02.gif
+│   └── js/
+│       └── script.js
 └── ex25/
     ├── index.html
     ├── css/
