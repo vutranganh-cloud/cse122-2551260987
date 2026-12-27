@@ -14,7 +14,7 @@ cd cse122-2551260987
 Mở trực tiếp tệp `index.html` trong thư mục bài tương ứng hoặc chạy bằng `live-server`:
 
 ```bash
-npx live-server ex23
+npx live-server ex24
 ```
 
 ## Exercises
@@ -44,6 +44,7 @@ npx live-server ex23
 | ex21 | Cổng thông tin 4 vùng (Grid Areas) | HTML5, CSS3 Grid Areas | `ex21/index.html` |
 | ex22 | Chuyển đổi giao diện Sáng / Tối | HTML5, CSS Variables, JS | `ex22/index.html` |
 | ex23 | Thư viện ảnh hiệu ứng Hover Zoom | HTML5, CSS3 Grid, Transition | `ex23/index.html` |
+| ex24 | Bảng giá 3 gói (Pricing Table) | HTML5, CSS3 Grid & Flexbox | `ex24/index.html` |
 | ex25 | Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 | `ex25/index.html` |
 
 ## Folder Structure
@@ -52,18 +53,11 @@ npx live-server ex23
 cse122-2551260987/
 ├── .gitignore
 ├── README.md
-├── ex01/ ... ex22/
-├── ex23/
+├── ex01/ ... ex23/
+├── ex24/
 │   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       ├── 1-vinh-ha-long.jpg
-│       ├── 2-son-doong.jpg
-│       ├── 3-thac-ban-gioc.jpg
-│       ├── 4-fansipan.jpg
-│       ├── 5-mekong.jpg
-│       └── 6-phong-nha.jpg
+│   └── css/
+│       └── style.css
 └── ex25/
     ├── index.html
     ├── css/
