@@ -16,7 +16,7 @@ cd cse122-2551260987
 Mở trực tiếp `exNN/index.html` bằng trình duyệt web, tiện ích **Live Server** trong VS Code, hoặc chạy nhanh bằng `npx`:
 
 ```bash
-npx live-server ex14
+npx live-server ex15
 ```
 
 ## Exercises (`ex01` – `ex15`)
