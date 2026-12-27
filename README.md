@@ -14,7 +14,7 @@ cd cse122-2551260987
 Mở trực tiếp tệp `index.html` trong thư mục bài tương ứng hoặc chạy bằng `live-server`:
 
 ```bash
-npx live-server ex24
+npx live-server ex26
 ```
 
 ## Exercises
@@ -46,6 +46,7 @@ npx live-server ex24
 | ex23 | Thư viện ảnh hiệu ứng Hover Zoom | HTML5, CSS3 Grid, Transition | `ex23/index.html` |
 | ex24 | Bảng giá 3 gói (Pricing Table) | HTML5, CSS3 Grid & Flexbox | `ex24/index.html` |
 | ex25 | Trang du lịch với Navbar & Grid | HTML5, CSS3, Bootstrap 6 | `ex25/index.html` |
+| ex26 | Form đăng ký CLB Lập trình Web | HTML5, CSS3, Bootstrap 6, JS | `ex26/index.html` |
 
 ## Folder Structure
 
@@ -53,19 +54,13 @@ npx live-server ex24
 cse122-2551260987/
 ├── .gitignore
 ├── README.md
-├── ex01/ ... ex23/
-├── ex24/
-│   ├── index.html
-│   └── css/
-│       └── style.css
-└── ex25/
+├── ex01/ ... ex25/
+└── ex26/
     ├── index.html
     ├── css/
     │   └── style.css
-    └── images/
-        ├── 1-vinh-ha-long.jpg
-        ├── 3-thac-ban-gioc.jpg
-        └── 4-fansipan.jpg
+    └── js/
+        └── script.js
 ```
 
 ## Technologies
@@ -74,7 +69,7 @@ cse122-2551260987/
 - CSS3 (Variables, Flexbox, Grid, Grid Areas, Filter, Transform, Transition, Responsive, Dark Mode)
 - SVG Filter (`feTurbulence`, `feDisplacementMap`)
 - JavaScript ES6+ (DOM API, Event Handling, RPN, localStorage)
-- Bootstrap 6.0.0-alpha.2 (Drawer Navbar, Grid 12 cột, Utilities)
+- Bootstrap 6.0.0-alpha.2 (Drawer Navbar, Grid 12 cột, Form Field, Validation, Utilities)
 
 ## Author / Contact
 
