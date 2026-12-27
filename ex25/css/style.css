@@ -1,0 +1,79 @@
+:root {
+  --card-image-height: 180px;
+  --focus-ring-color: #0d6efd;
+  --surface-dark: #111827;
+  --bg-dark: #0f172a;
+  --text-dark: #f1f5f9;
+  --muted-dark: #cbd5e1;
+  --border-dark: #334155;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.card-img-top {
+  height: var(--card-image-height);
+  object-fit: cover;
+  width: 100%;
+}
+
+.destination-card {
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-4px);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.card-body .btn {
+  margin-top: auto;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--focus-ring-color);
+  outline-offset: 2px;
+}
+
+@media (max-width: 767.98px) {
+  .hero-banner {
+    text-align: center;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--bg-dark);
+    color: var(--text-dark);
+  }
+
+  .hero-banner,
+  .destination-card {
+    background-color: var(--surface-dark);
+    border-color: var(--border-dark);
+    color: var(--text-dark);
+  }
+
+  .hero-banner .fg-3,
+  .destination-card .fg-3 {
+    color: var(--muted-dark);
+  }
+}
