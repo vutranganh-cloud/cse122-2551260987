@@ -16,18 +16,18 @@ const PRECEDENCE = {
 
 function normalizeExpression(expr) {
     return expr
-        .replaceAll('x', '*')
+        .replaceAll('\u00d7', '*')
         .replaceAll('÷', '/')
-        .replaceAll('-', '-')
+        .replaceAll('−', '-')
         .replace(/\s+/g, '');
 }
 
 function formatForDisplay(expr) {
     return expr
-        .replaceAll('*', ' x ')
+        .replaceAll('*', ' \u00d7 ')
         .replaceAll('/', ' ÷ ')
         .replaceAll('+', ' + ')
-        .replaceAll('-', ' - ')
+        .replaceAll('-', ' − ')
         .replaceAll('%', ' % ')
         .replace(/\s+/g, ' ')
         .trim();
@@ -54,7 +54,6 @@ function tokenize(rawExpr) {
             continue;
         }
 
-        // Hỗ trợ dấu trừ âm (unary minus)
         if (ch === '-') {
             const prev = tokens[tokens.length - 1];
             const isUnary = !prev || prev.type === 'op' || prev.value === '(';
@@ -178,8 +177,7 @@ function evaluateRpn(rpn) {
 function safeEvaluate(rawExpr) {
     const tokens = tokenize(rawExpr);
     if (tokens.length === 0) return 0;
-    const rpn = toRpn(tokens);
-    return evaluateRpn(rpn);
+    return evaluateRpn(toRpn(tokens));
 }
 
 function updateDisplay() {
@@ -239,8 +237,6 @@ keypadEl.addEventListener('click', (event) => {
     const { action, value } = btn.dataset;
     if (action === 'clear') {
         clearAll();
-    } else if (action === 'backspace') {
-        backspace();
     } else if (action === 'equals') {
         calculate();
     } else if (value) {
