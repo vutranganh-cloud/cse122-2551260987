@@ -1,0 +1,173 @@
+:root {
+    --page-bg: #fff7ed;
+    --card-bg: #ffffff;
+    --card-border: #fed7aa;
+    --primary: #c2410c;
+    --primary-hover: #9a3412;
+    --ok: #16a34a;
+    --error: #dc2626;
+    --error-bg: #fef2f2;
+    --input-border: #cbd5e1;
+    --text: #1f2937;
+    --muted: #6b7280;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: var(--page-bg);
+    color: var(--text);
+    margin: 0;
+    padding: 24px 16px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    width: 100%;
+    max-width: 560px;
+}
+
+.register-card {
+    width: 100%;
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 28px 30px;
+    box-shadow: 0 12px 28px rgba(194, 65, 12, 0.08);
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: var(--primary);
+    font-size: 24px;
+    margin: 0 0 6px;
+}
+
+header p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 2px solid var(--input-border);
+    border-radius: 8px;
+    font: inherit;
+    background-color: var(--card-bg);
+    color: var(--text);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+input.is-error {
+    border-color: var(--error);
+    background-color: var(--error-bg);
+}
+
+input.is-ok {
+    border-color: var(--ok);
+    background-color: var(--card-bg);
+}
+
+.message {
+    font-size: 12.5px;
+    min-height: 18px;
+    margin-top: 5px;
+}
+
+.message.is-error {
+    color: var(--error);
+}
+
+.message.is-ok {
+    color: var(--ok);
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: var(--primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 13px;
+    margin-top: 4px;
+    font: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-submit:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.submit-success {
+    margin: 14px 0 0;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background-color: #f0fdf4;
+    border: 1px solid var(--ok);
+    color: var(--ok);
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .register-card {
+        padding: 20px 18px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0f172a;
+        --card-bg: #1e293b;
+        --card-border: #334155;
+        --input-border: #475569;
+        --error-bg: #3b171b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+    }
+
+    .submit-success {
+        background-color: #052e16;
+    }
+}
