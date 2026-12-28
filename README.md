@@ -14,8 +14,9 @@ cd cse122-2551260987
 Mở trực tiếp tệp `exNN/index.html` trên trình duyệt hoặc chạy bằng `live-server`:
 
 ```bash
-npx live-server ex15
-# Thay ex15 bằng ex01 .. ex30 để xem bài bất kỳ
+npm start
+# hoặc chạy bài bất kỳ (ex01 .. ex30):
+npx live-server ex16
 ```
 
 ### Code Example
@@ -74,14 +75,15 @@ npx live-server ex15
 ```text
 cse122-2551260987/
 ├── .gitignore
+├── package.json
 ├── README.md
 ├── screenshots/
-│   ├── ex01.png ... ex30.png
+│   └── ex01.png ... ex30.png
 └── ex01/ ... ex30/
     ├── index.html
     ├── css/style.css
-    ├── js/script.js          # Các bài có tương tác
-    └── images/               # Các bài có dùng ảnh
+    ├── js/script.js
+    └── images/
 ```
 
 ## Technologies
@@ -89,7 +91,7 @@ cse122-2551260987/
 - **HTML5:** Semantic tags, Form Validation, Dialog, Details/Summary, ARIA.
 - **CSS3:** Custom Properties (`:root`), Flexbox, Grid, Grid Areas, Multi-column, Filter, Transform, Transition, Responsive `@media`, `prefers-color-scheme: dark`.
 - **SVG Filter:** `feTurbulence`, `feDisplacementMap` (`ex20`).
-- **JavaScript ES6+:** DOM API, ES Modules, Event Handling, Shunting-Yard (RPN), Regex Validation, `localStorage`.
+- **JavaScript ES6+:** DOM API, ES Modules, Event Handling, Shunting-Yard (RPN), Regex Validation, `crypto.randomUUID()`, `localStorage`.
 - **Bootstrap 6.0.0-alpha.2:** Drawer Navbar, Grid 12 cột, Form Field, Card, Dialog, Accordion, Carousel, Nav Pills, Table, Badge, Pagination, Progress, List Group (`ex25`–`ex30`).
 
 ## Author / Contact
