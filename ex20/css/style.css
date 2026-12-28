@@ -1,0 +1,233 @@
+:root {
+  --bg-page: #0d1117;
+  --bg-card: #1c2226;
+  --bg-button: #22282d;
+  --bg-button-hover: #2d363d;
+  --border-button: #36414a;
+  --primary: #0d6efd;
+  --text-main: #e6edf3;
+  --text-muted: #9aa4ae;
+  --gold-start: #f9e27d;
+  --gold-mid: #d4a017;
+  --gold-end: #fff1a8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+.site-header {
+  padding: 24px 20px 8px;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.site-header p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.lab-container {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.preview-card {
+  width: 100%;
+  max-width: 560px;
+  padding: 32px 24px;
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+
+.image-stage {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+#target-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: filter 0.35s ease, transform 0.35s ease;
+}
+
+.metallic-caption {
+  font-size: 28px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, var(--gold-start), var(--gold-mid), var(--gold-end));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.controls {
+  width: 100%;
+}
+
+.button-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-btn {
+  padding: 9px 18px;
+  border: 1px solid var(--border-button);
+  border-radius: 8px;
+  background-color: var(--bg-button);
+  color: var(--text-main);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.filter-btn:hover {
+  background-color: var(--bg-button-hover);
+  transform: translateY(-1px);
+}
+
+.filter-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.filter-btn.active {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+/* 13 CSS3 & SVG Filter Effects */
+.effect-gray {
+  filter: grayscale(1);
+}
+
+.effect-xray {
+  filter: invert(1) grayscale(1);
+}
+
+.effect-invert {
+  filter: invert(1);
+}
+
+.effect-fliph {
+  transform: scaleX(-1);
+}
+
+.effect-flipv {
+  transform: scaleY(-1);
+}
+
+.effect-glow {
+  filter: drop-shadow(0 0 14px #ffd700);
+}
+
+.effect-shadow {
+  filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.75));
+}
+
+.effect-bold-shadow {
+  filter: drop-shadow(8px 8px 0 #000000);
+}
+
+.effect-drop-shadow {
+  filter: drop-shadow(12px 12px 10px rgba(0, 0, 0, 0.85));
+}
+
+.effect-blur {
+  filter: blur(3px);
+}
+
+.effect-wave {
+  filter: url(#song);
+  transform: skewX(6deg);
+}
+
+.effect-mask {
+  filter: contrast(1.8) brightness(0.85);
+}
+
+.effect-alpha {
+  filter: opacity(0.4);
+}
+
+.svg-filters {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.site-footer {
+  padding: 16px 20px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .preview-card {
+    padding: 24px 16px;
+  }
+
+  .metallic-caption {
+    font-size: 22px;
+  }
+
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0d1117;
+    --bg-card: #1c2226;
+    --text-main: #e6edf3;
+  }
+}
