@@ -1,117 +1,145 @@
 const STORAGE_KEY = 'cse122_ex16_todos';
 
 const DEFAULT_TASKS = [
-    { id: 1, title: 'Đọc chương HTML5 cơ bản', done: true },
-    { id: 2, title: 'Làm bài tập CSS Grid', done: false },
-    { id: 3, title: 'Quay video OBS nộp bài', done: false }
+  { id: 'task-1', title: 'Đọc chương HTML5 cơ bản', done: true },
+  { id: 'task-2', title: 'Làm bài tập CSS Grid', done: false },
+  { id: 'task-3', title: 'Quay video OBS nộp bài', done: false },
 ];
 
-const formEl = document.querySelector('#todo-form');
-const inputEl = document.querySelector('#task-input');
-const errorEl = document.querySelector('#form-error');
-const listEl = document.querySelector('#todo-list');
-const counterEl = document.querySelector('#task-counter');
+const form = document.getElementById('todo-form');
+const taskInput = document.getElementById('task-input');
+const errorMsg = document.getElementById('error-msg');
+const taskList = document.getElementById('task-list');
+const taskCounter = document.getElementById('task-counter');
+
+let fallbackIdCounter = 1;
+
+function generateTaskId() {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return crypto.randomUUID();
+  }
+  fallbackIdCounter += 1;
+  return `task-${Date.now()}-${fallbackIdCounter}`;
+}
+
+function loadTasks() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) {
+      return DEFAULT_TASKS.map((item) => ({ ...item }));
+    }
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : DEFAULT_TASKS.map((item) => ({ ...item }));
+  } catch {
+    return DEFAULT_TASKS.map((item) => ({ ...item }));
+  }
+}
+
+function saveTasks(items) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+  } catch {
+    // Bỏ qua nếu trình duyệt chặn localStorage
+  }
+}
 
 let tasks = loadTasks();
 
-function loadTasks() {
-    try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return DEFAULT_TASKS.map((t) => ({ ...t }));
-        const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed)) return parsed;
-    } catch {
-        // Bỏ qua nếu trình duyệt chặn localStorage
-    }
-    return DEFAULT_TASKS.map((t) => ({ ...t }));
-}
-
-function saveTasks() {
-    try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
-    } catch {
-        // Bỏ qua nếu trình duyệt chặn localStorage
-    }
-}
-
-function showError(message) {
-    errorEl.textContent = message;
-    errorEl.hidden = false;
-}
-
-function clearError() {
-    errorEl.textContent = '';
-    errorEl.hidden = true;
-}
-
 function updateCounter() {
-    const remaining = tasks.filter((task) => !task.done).length;
-    counterEl.textContent = `Còn ${remaining} việc chưa hoàn thành`; }  function createTaskItem(task) { const li = document.createElement('li'); li.className = task.done ? 'todo-item done' : 'todo-item';  const toggleBtn = document.createElement('button'); toggleBtn.type = 'button'; toggleBtn.className = 'todo-toggle'; toggleBtn.setAttribute('aria-pressed', String(task.done)); toggleBtn.addEventListener('click', () => toggleTask(task.id));  const checkBox = document.createElement('span'); checkBox.className = 'check-box'; checkBox.setAttribute('aria-hidden', 'true');  const titleSpan = document.createElement('span'); titleSpan.className = 'task-text'; titleSpan.textContent = task.title;  toggleBtn.append(checkBox, titleSpan);  const deleteBtn = document.createElement('button'); deleteBtn.type = 'button'; deleteBtn.className = 'btn-delete'; deleteBtn.textContent = 'Xoá'; deleteBtn.setAttribute('aria-label', `Xoá việc: ${task.title}`);
-    deleteBtn.addEventListener('click', () => deleteTask(task.id));
+  const remaining = tasks.filter((item) => !item.done).length;
+  taskCounter.textContent = `Còn ${remaining} việc chưa hoàn thành`;
+}
 
-    li.append(toggleBtn, deleteBtn);
-    return li;
+function toggleTask(taskId) {
+  tasks = tasks.map((item) =>
+    item.id === taskId ? { ...item, done: !item.done } : item
+  );
+  saveTasks(tasks);
+  renderTasks();
+}
+
+function deleteTask(taskId) {
+  tasks = tasks.filter((item) => item.id !== taskId);
+  saveTasks(tasks);
+  renderTasks();
+}
+
+function createTaskItem(task) {
+  const li = document.createElement('li');
+  li.className = task.done ? 'task-item done' : 'task-item';
+
+  const toggleGroup = document.createElement('div');
+  toggleGroup.className = 'task-toggle';
+  toggleGroup.addEventListener('click', () => {
+    toggleTask(task.id);
+  });
+
+  const checkbox = document.createElement('button');
+  checkbox.type = 'button';
+  checkbox.className = 'o-kiem';
+  checkbox.setAttribute('aria-pressed', String(task.done));
+  checkbox.setAttribute(
+    'aria-label',
+    task.done ? `Bỏ đánh dấu hoàn thành: ${task.title}` : `Đánh dấu hoàn thành: ${task.title}`
+  );
+  checkbox.addEventListener('click', (event) => {
+    event.stopPropagation();
+    toggleTask(task.id);
+  });
+
+  const titleSpan = document.createElement('span');
+  titleSpan.className = 'ten-viec';
+  titleSpan.textContent = task.title;
+
+  toggleGroup.append(checkbox, titleSpan);
+
+  const deleteBtn = document.createElement('button');
+  deleteBtn.type = 'button';
+  deleteBtn.className = 'nut-xoa';
+  deleteBtn.textContent = 'Xoá';
+  deleteBtn.setAttribute('aria-label', `Xoá công việc: ${task.title}`);
+  deleteBtn.addEventListener('click', () => {
+    deleteTask(task.id);
+  });
+
+  li.append(toggleGroup, deleteBtn);
+  return li;
 }
 
 function renderTasks() {
-    listEl.textContent = '';
-
-    if (tasks.length === 0) {
-        const emptyLi = document.createElement('li');
-        emptyLi.className = 'empty-state';
-        emptyLi.textContent = 'Chưa có công việc nào. Hãy thêm việc mới!';
-        listEl.appendChild(emptyLi);
-    } else {
-        const fragment = document.createDocumentFragment();
-        tasks.forEach((task) => {
-            fragment.appendChild(createTaskItem(task));
-        });
-        listEl.appendChild(fragment);
-    }
-
-    updateCounter();
+  const fragment = document.createDocumentFragment();
+  tasks.forEach((task) => {
+    fragment.appendChild(createTaskItem(task));
+  });
+  taskList.replaceChildren(fragment);
+  updateCounter();
 }
 
-function addTask(title) {
-    tasks.push({
-        id: Date.now(),
-        title,
-        done: false
-    });
-    saveTasks();
-    renderTasks();
-}
+taskInput.addEventListener('input', () => {
+  errorMsg.textContent = '';
+});
 
-function toggleTask(id) {
-    tasks = tasks.map((task) =>
-        task.id === id ? { ...task, done: !task.done } : task
-    );
-    saveTasks();
-    renderTasks();
-}
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const title = taskInput.value.trim();
 
-function deleteTask(id) {
-    tasks = tasks.filter((task) => task.id !== id);
-    saveTasks();
-    renderTasks();
-}
+  if (!title) {
+    errorMsg.textContent = 'Vui lòng nhập tên công việc trước khi thêm.';
+    taskInput.focus();
+    return;
+  }
 
-inputEl.addEventListener('input', clearError);
+  tasks.push({
+    id: generateTaskId(),
+    title,
+    done: false,
+  });
 
-formEl.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const title = inputEl.value.trim();
-
-    if (!title) {
-        showError('Vui lòng nhập tên công việc trước khi thêm.');
-        inputEl.focus();
-        return;
-    }
-
-    clearError();
-    addTask(title);
-    inputEl.value = '';
-    inputEl.focus();
+  taskInput.value = '';
+  errorMsg.textContent = '';
+  saveTasks(tasks);
+  renderTasks();
+  taskInput.focus();
 });
 
 renderTasks();
