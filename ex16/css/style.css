@@ -1,254 +1,228 @@
 :root {
-    --primary: #6d28d9;
-    --primary-hover: #5b21b6;
-    --border-dashed: #ede9fe;
-    --border-input: #d1d5db;
-    --done-text: #9ca3af;
-    --delete-bg: #fde2e2;
-    --delete-hover: #fecaca;
-    --delete-text: #b91c1c;
-    --page-bg: #f3f4f6;
-    --card-bg: #ffffff;
-    --text: #1f2937;
-    --muted: #6b7280;
+  --bg-page: #f5f3ff;
+  --surface: #ffffff;
+  --primary: #6d28d9;
+  --primary-hover: #5b21b6;
+  --border-dashed: #ede9fe;
+  --border-input: #ddd6fe;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --text-done: #9ca3af;
+  --delete-bg: #fde2e2;
+  --delete-bg-hover: #fecaca;
+  --delete-text: #b91c1c;
+  --shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
 }
 
-* {
-    box-sizing: border-box;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    font-size: 14px;
-    background-color: var(--page-bg);
-    color: var(--text);
-    margin: 0;
-    padding: 24px 16px;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
 }
 
-main {
-    width: 100%;
-    max-width: 600px;
+.page-wrapper {
+  padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
 }
 
-.todo-app {
-    width: 100%;
-    background-color: var(--card-bg);
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+.ung-dung {
+  width: 100%;
+  max-width: 600px;
+  background-color: var(--surface);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
 }
 
-header {
-    background-color: var(--primary);
-    color: #ffffff;
-    padding: 18px 24px;
+.app-header {
+  padding: 18px 24px;
+  background-color: var(--primary);
+  color: #ffffff;
 }
 
-header h1 {
-    font-size: 22px;
-    margin: 0 0 6px;
+.app-header h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+  font-weight: 700;
 }
 
-header p {
-    font-size: 13px;
-    margin: 0;
-    opacity: 0.92;
+.app-header p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.92;
 }
 
-.todo-form {
-    display: flex;
-    gap: 10px;
-    padding: 18px 24px;
-    border-bottom: 1px solid var(--border-dashed);
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 18px 24px 10px;
 }
 
-.todo-form input {
-    flex: 1;
-    min-width: 0;
-    padding: 10px 14px;
-    border: 1px solid var(--border-input);
-    border-radius: 8px;
-    font: inherit;
-    background-color: var(--card-bg);
-    color: var(--text);
+.thanh-nhap input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border-input);
+  border-radius: 8px;
+  background-color: var(--surface);
+  color: var(--text-main);
+  font: inherit;
+  font-size: 14px;
 }
 
-.todo-form input:focus {
-    border-color: var(--primary);
-    outline: none;
-    box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.18);
+.thanh-nhap input:focus-visible,
+.btn-add:focus-visible,
+.nut-xoa:focus-visible,
+.o-kiem:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 .btn-add {
-    background-color: var(--primary);
-    color: #ffffff;
-    border: none;
-    border-radius: 8px;
-    padding: 10px 20px;
-    font: inherit;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--primary);
+  color: #ffffff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
 }
 
 .btn-add:hover {
-    background-color: var(--primary-hover);
+  background-color: var(--primary-hover);
 }
 
-.form-error {
-    color: var(--delete-text);
-    font-size: 13px;
-    margin: -8px 24px 12px;
+.error-msg {
+  min-height: 18px;
+  margin: 0;
+  padding: 0 24px 8px;
+  color: var(--delete-text);
+  font-size: 13px;
 }
 
-.todo-list {
-    list-style: none;
-    margin: 0;
-    padding: 0 24px;
+.task-list {
+  margin: 0;
+  padding: 0 24px;
+  list-style: none;
 }
 
-.todo-item {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 13px 0;
-    border-bottom: 1px dashed var(--border-dashed);
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--border-dashed);
 }
 
-.todo-toggle {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    background: none;
-    border: none;
-    padding: 0;
-    font: inherit;
-    color: var(--text);
-    text-align: left;
-    cursor: pointer;
+.task-toggle {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
 }
 
-.todo-toggle:focus-visible,
-.btn-delete:focus-visible,
-.btn-add:focus-visible {
-    outline: 2px solid var(--primary);
-    outline-offset: 2px;
-    border-radius: 4px;
+.o-kiem {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--primary);
+  border-radius: 6px;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-.check-box {
-    width: 18px;
-    height: 18px;
-    flex-shrink: 0;
-    border: 2px solid #c4b5fd;
-    border-radius: 5px;
-    display: inline-block;
-    background-color: transparent;
-    transition: background-color 0.15s ease, border-color 0.15s ease;
+.ten-viec {
+  font-size: 15px;
+  color: var(--text-main);
+  word-break: break-word;
+  transition: color 0.2s ease;
 }
 
-.todo-item.done .check-box {
-    background-color: var(--primary);
-    border-color: var(--primary);
+.task-item.done .o-kiem {
+  background-color: var(--primary);
+  border-color: var(--primary);
 }
 
-.task-text {
-    word-break: break-word;
-    line-height: 1.45;
+.task-item.done .ten-viec {
+  text-decoration: line-through;
+  color: var(--text-done);
 }
 
-.todo-item.done .task-text {
-    text-decoration: line-through;
-    color: var(--done-text);
+.nut-xoa {
+  flex-shrink: 0;
+  padding: 5px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--delete-bg);
+  color: var(--delete-text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
 }
 
-.btn-delete {
-    flex-shrink: 0;
-    background-color: var(--delete-bg);
-    color: var(--delete-text);
-    border: none;
-    border-radius: 6px;
-    padding: 5px 12px;
-    font: inherit;
-    font-size: 13px;
-    cursor: pointer;
-    transition: background-color 0.15s ease;
+.nut-xoa:hover {
+  background-color: var(--delete-bg-hover);
 }
 
-.btn-delete:hover {
-    background-color: var(--delete-hover);
+.chan-trang {
+  padding: 16px 24px 20px;
+  color: var(--text-muted);
+  font-size: 13px;
 }
 
-.empty-state {
-    padding: 20px 0;
-    text-align: center;
-    color: var(--muted);
-    font-style: italic;
-}
-
-.todo-footer {
-    padding: 14px 24px 18px;
-    color: var(--muted);
-    font-size: 13px;
-}
-
-.todo-footer p {
-    margin: 0;
-}
-
-.sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
+.chan-trang p {
+  margin: 0;
 }
 
 @media (max-width: 520px) {
-    body {
-        padding: 12px;
-    }
+  .thanh-nhap {
+    flex-direction: column;
+    padding: 16px 16px 8px;
+  }
 
-    header,
-    .todo-form,
-    .todo-list,
-    .todo-footer {
-        padding-left: 16px;
-        padding-right: 16px;
-    }
+  .btn-add {
+    width: 100%;
+  }
 
-    .todo-form {
-        flex-direction: column;
-    }
-
-    .btn-add {
-        width: 100%;
-    }
+  .task-list,
+  .chan-trang,
+  .error-msg {
+    padding-inline: 16px;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
-    :root {
-        --page-bg: #0f172a;
-        --card-bg: #1e293b;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --border-dashed: #334155;
-        --border-input: #475569;
-        --done-text: #64748b;
-        --delete-bg: #450a0a;
-        --delete-hover: #7f1d1d;
-        --delete-text: #fca5a5;
-    }
+  :root {
+    --bg-page: #0f172a;
+    --surface: #1e293b;
+    --border-dashed: #334155;
+    --border-input: #475569;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --text-done: #64748b;
+    --delete-bg: #7f1d1d;
+    --delete-bg-hover: #991b1b;
+    --delete-text: #fecaca;
+    --shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+  }
 }
